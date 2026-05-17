@@ -1,0 +1,27 @@
+{
+  "goal": "Prepare an agent brief for evaluating long-context MiMo workflows",
+  "chunks": [
+    {
+      "id": "ctx-110b2b9305",
+      "source": "product-brief.md",
+      "index": 0,
+      "text": "product brief mimo context forge helps agent builders prepare large project context for long-context models. the product is aimed at developers who work across multiple repositories meeting transcripts specs and operational notes. the first release should prove that a local deterministic pipeline can create useful context packs before adding a mimo api provider.",
+      "score": 9.9635
+    },
+    {
+      "id": "ctx-ea706c329d",
+      "source": "architecture.md",
+      "index": 0,
+      "text": "architecture notes the pipeline has five stages loader chunker scorer composer and provider adapter. the provider adapter is optional for the local mvp but will later call mimo v2.5 for long-context reranking and synthesis. the output must include citations so an agent can verify claims before writing code or making plans.",
+      "score": 8.0889
+    },
+    {
+      "id": "ctx-d773da3959",
+      "source": "roadmap.json",
+      "index": 0,
+      "text": "milestones local cli sample artifacts mimo provider multimodal notes agent adapters agent_tools hermes agent claude code cursor openclaw",
+      "score": 3.8248
+    }
+  ],
+  "markdown": "# MiMo Context Forge Brief\n\n**Goal:** Prepare an agent brief for evaluating long-context MiMo workflows\n\n## Executive summary\n\nThis brief collects the highest-signal source chunks for an AI agent. Each evidence block includes a stable citation ID and source path so downstream model outputs can be traced back to files.\n\n## Recommended agent instructions\n\n- Use the evidence blocks below before making assumptions.\n- Cite chunk IDs when producing decisions, plans, or code changes.\n- If the task needs broader context, load the cited source files first.\n- For MiMo V2.5, pass the complete source bundle when the task benefits from the 1M-token window.\n\n## Evidence pack\n\n### 1. `ctx-110b2b9305` — product-brief.md\n\nScore: `9.9635` · chunk index: `0`\n\n> product brief mimo context forge helps agent builders prepare large project context for long-context models. the product is aimed at developers who work across multiple repositories meeting transcripts specs and operational notes. the first release should prove that a local deterministic pipeline can create useful context packs before adding a mimo api provider.\n\n### 2. `ctx-ea706c329d` — architecture.md\n\nScore: `8.0889` · chunk index: `0`\n\n> architecture notes the pipeline has five stages loader chunker scorer composer and provider adapter. the provider adapter is optional for the local mvp but will later call mimo v2.5 for long-context reranking and synthesis. the output must include citations so an agent can verify claims before writing code or making plans.\n\n### 3. `ctx-d773da3959` — roadmap.json\n\nScore: `3.8248` · chunk index: `0`\n\n> milestones local cli sample artifacts mimo provider multimodal notes agent adapters agent_tools hermes agent claude code cursor openclaw\n"
+}

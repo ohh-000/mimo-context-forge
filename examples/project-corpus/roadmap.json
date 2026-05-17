@@ -1,0 +1,15 @@
+{
+  "milestones": [
+    "local CLI",
+    "sample artifacts",
+    "MiMo provider",
+    "multimodal notes",
+    "agent adapters"
+  ],
+  "agent_tools": [
+    "Hermes Agent",
+    "Claude Code",
+    "Cursor",
+    "OpenClaw"
+  ]
+}
